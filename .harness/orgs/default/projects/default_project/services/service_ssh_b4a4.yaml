@@ -1,0 +1,6 @@
+service:
+  name: service_ssh_b4a4
+  identifier: service_ssh_b4a4
+  serviceDefinition:
+    type: Ssh
+    spec: {}
